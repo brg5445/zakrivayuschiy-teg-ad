@@ -11,7 +11,7 @@
   --background-color: #ffffff;
   --main-color: #000000;
   --heart-fill-color: #FF0000;
-  --text-stroke-color: #ffffff;
+  --text-stroke-color: rgb(255, 255, 255, 0.5);
   --mix-blend-color: #ffffff;
   --border: 2px solid var(--main-color);
   --page-background: 

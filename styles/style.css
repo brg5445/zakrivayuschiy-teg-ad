@@ -40,6 +40,7 @@
   font-size: clamp(49px, 4.0625rem, 6vw);
   line-height: 1;
   font-family: var(--accent-font);
+  text-decoration: none;
 }
 
 .logo-group__title:focus {
